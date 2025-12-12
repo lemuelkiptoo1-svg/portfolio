@@ -1,0 +1,202 @@
+[
+    {
+        "id": "skill-1",
+        "name": "JavaScript",
+        "icon": "fab fa-js-square",
+        "description": "ES6+, Modern JavaScript, Async/Await, Modules",
+        "category": "frontend",
+        "level": "expert",
+        "years": 5,
+        "projects": 45
+    },
+    {
+        "id": "skill-2",
+        "name": "React",
+        "icon": "fab fa-react",
+        "description": "Hooks, Context, Redux, Next.js, Testing",
+        "category": "frontend",
+        "level": "expert",
+        "years": 4,
+        "projects": 32
+    },
+    {
+        "id": "skill-3",
+        "name": "Node.js",
+        "icon": "fab fa-node-js",
+        "description": "Express, REST APIs, Authentication, WebSockets",
+        "category": "backend",
+        "level": "expert",
+        "years": 4,
+        "projects": 28
+    },
+    {
+        "id": "skill-4",
+        "name": "TypeScript",
+        "icon": "fas fa-code",
+        "description": "Type Safety, Interfaces, Generics, Tooling",
+        "category": "frontend",
+        "level": "advanced",
+        "years": 3,
+        "projects": 18
+    },
+    {
+        "id": "skill-5",
+        "name": "Python",
+        "icon": "fab fa-python",
+        "description": "Django, Flask, Data Analysis, Automation",
+        "category": "backend",
+        "level": "advanced",
+        "years": 3,
+        "projects": 15
+    },
+    {
+        "id": "skill-6",
+        "name": "MongoDB",
+        "icon": "fas fa-database",
+        "description": "NoSQL, Aggregation, Indexing, Atlas",
+        "category": "database",
+        "level": "advanced",
+        "years": 3,
+        "projects": 22
+    },
+    {
+        "id": "skill-7",
+        "name": "PostgreSQL",
+        "icon": "fas fa-database",
+        "description": "SQL, Relationships, Performance, Security",
+        "category": "database",
+        "level": "intermediate",
+        "years": 2,
+        "projects": 12
+    },
+    {
+        "id": "skill-8",
+        "name": "AWS",
+        "icon": "fab fa-aws",
+        "description": "EC2, S3, Lambda, RDS, CloudFront",
+        "category": "devops",
+        "level": "intermediate",
+        "years": 2,
+        "projects": 10
+    },
+    {
+        "id": "skill-9",
+        "name": "Docker",
+        "icon": "fab fa-docker",
+        "description": "Containers, Docker Compose, Orchestration",
+        "category": "devops",
+        "level": "intermediate",
+        "years": 2,
+        "projects": 8
+    },
+    {
+        "id": "skill-10",
+        "name": "Git",
+        "icon": "fab fa-git-alt",
+        "description": "Version Control, Collaboration, CI/CD",
+        "category": "tools",
+        "level": "expert",
+        "years": 5,
+        "projects": 50
+    },
+    {
+        "id": "skill-11",
+        "name": "HTML5",
+        "icon": "fab fa-html5",
+        "description": "Semantic Markup, Accessibility, Web Components",
+        "category": "frontend",
+        "level": "expert",
+        "years": 5,
+        "projects": 50
+    },
+    {
+        "id": "skill-12",
+        "name": "CSS3",
+        "icon": "fab fa-css3-alt",
+        "description": "Flexbox, Grid, Animations, Responsive Design",
+        "category": "frontend",
+        "level": "expert",
+        "years": 5,
+        "projects": 50
+    },
+    {
+        "id": "skill-13",
+        "name": "SASS/SCSS",
+        "icon": "fab fa-sass",
+        "description": "Preprocessing, Mixins, Variables, Modules",
+        "category": "frontend",
+        "level": "advanced",
+        "years": 4,
+        "projects": 35
+    },
+    {
+        "id": "skill-14",
+        "name": "GraphQL",
+        "icon": "fas fa-project-diagram",
+        "description": "Queries, Mutations, Apollo, Schema Design",
+        "category": "backend",
+        "level": "intermediate",
+        "years": 2,
+        "projects": 6
+    },
+    {
+        "id": "skill-15",
+        "name": "Redis",
+        "icon": "fas fa-bolt",
+        "description": "Caching, Sessions, Pub/Sub, Performance",
+        "category": "database",
+        "level": "intermediate",
+        "years": 2,
+        "projects": 8
+    },
+    {
+        "id": "skill-16",
+        "name": "Jest",
+        "icon": "fas fa-vial",
+        "description": "Unit Testing, Integration Testing, Mocking",
+        "category": "testing",
+        "level": "advanced",
+        "years": 3,
+        "projects": 25
+    },
+    {
+        "id": "skill-17",
+        "name": "Cypress",
+        "icon": "fas fa-check-circle",
+        "description": "E2E Testing, Component Testing, Automation",
+        "category": "testing",
+        "level": "intermediate",
+        "years": 2,
+        "projects": 10
+    },
+    {
+        "id": "skill-18",
+        "name": "Webpack",
+        "icon": "fas fa-cogs",
+        "description": "Bundling, Optimization, Loaders, Plugins",
+        "category": "tools",
+        "level": "advanced",
+        "years": 3,
+        "projects": 20
+    },
+    {
+        "id": "skill-19",
+        "name": "Figma",
+        "icon": "fas fa-palette",
+        "description": "UI Design, Prototyping, Design Systems",
+        "category": "design",
+        "level": "intermediate",
+        "years": 2,
+        "projects": 15
+    },
+    {
+        "id": "skill-20",
+        "name": "Agile/Scrum",
+        "icon": "fas fa-tasks",
+        "description": "Project Management, Sprint Planning, Retrospectives",
+        "category": "methodology",
+        "level": "advanced",
+        "years": 4,
+        "projects": 40
+    }
+]

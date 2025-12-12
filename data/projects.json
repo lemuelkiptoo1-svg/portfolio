@@ -1,0 +1,283 @@
+[
+    {
+        "id": "project-1",
+        "title": "E-Commerce Platform",
+        "description": "A full-featured online marketplace with user authentication, shopping cart, payment processing, and admin dashboard. Built with modern web technologies for optimal performance and user experience.",
+        "image": "../assets/images/projects/ecommerce.jpg",
+        "category": "fullstack",
+        "tags": ["React", "Node.js", "MongoDB", "Express", "Stripe", "Redux", "JWT"],
+        "liveLink": "https://demo-ecommerce.alexjohnson.dev",
+        "codeLink": "https://github.com/alexjohnson/ecommerce-platform",
+        "features": [
+            "User authentication & authorization",
+            "Product catalog with search & filters",
+            "Shopping cart & checkout process",
+            "Payment integration with Stripe",
+            "Admin dashboard for inventory management",
+            "Order tracking system",
+            "User reviews & ratings"
+        ],
+        "technologies": [
+            "React for frontend",
+            "Node.js & Express for backend",
+            "MongoDB for database",
+            "Redux for state management",
+            "Stripe for payments",
+            "JWT for authentication"
+        ],
+        "date": "2023-10-15",
+        "status": "completed"
+    },
+    {
+        "id": "project-2",
+        "title": "Task Management App",
+        "description": "A collaborative task management application with real-time updates, team features, and project tracking. Designed to improve team productivity and project organization.",
+        "image": "../assets/images/projects/taskapp.jpg",
+        "category": "web",
+        "tags": ["Vue.js", "Firebase", "WebSockets", "Vuex", "PWA"],
+        "liveLink": "https://taskapp.alexjohnson.dev",
+        "codeLink": "https://github.com/alexjohnson/task-management",
+        "features": [
+            "Real-time task updates",
+            "Drag & drop interface",
+            "Team collaboration features",
+            "Project timeline view",
+            "File attachments",
+            "Mobile responsive",
+            "Offline capability"
+        ],
+        "technologies": [
+            "Vue.js 3 with Composition API",
+            "Firebase for backend",
+            "WebSockets for real-time",
+            "Vuex for state management",
+            "Progressive Web App features"
+        ],
+        "date": "2023-08-22",
+        "status": "completed"
+    },
+    {
+        "id": "project-3",
+        "title": "Fitness Tracker Mobile App",
+        "description": "A mobile application for tracking workouts, nutrition, and fitness goals with social features and progress analytics. Available on both iOS and Android platforms.",
+        "image": "../assets/images/projects/fitness.jpg",
+        "category": "mobile",
+        "tags": ["React Native", "GraphQL", "AWS", "Expo", "Apollo"],
+        "liveLink": "https://play.google.com/store/apps/details?id=com.fitness.tracker",
+        "codeLink": "https://github.com/alexjohnson/fitness-tracker",
+        "features": [
+            "Workout tracking with custom routines",
+            "Nutrition logging with barcode scanner",
+            "Progress charts & analytics",
+            "Social features & challenges",
+            "Integration with wearables",
+            "Personalized recommendations",
+            "Dark/Light theme support"
+        ],
+        "technologies": [
+            "React Native with Expo",
+            "GraphQL for APIs",
+            "AWS Amplify for backend",
+            "Apollo Client",
+            "Reanimated for animations"
+        ],
+        "date": "2023-06-10",
+        "status": "completed"
+    },
+    {
+        "id": "project-4",
+        "title": "Weather Dashboard",
+        "description": "A real-time weather application with detailed forecasts, location-based alerts, and interactive weather maps. Features clean design and intuitive user interface.",
+        "image": "../assets/images/projects/weather.jpg",
+        "category": "web",
+        "tags": ["JavaScript", "API", "Chart.js", "Leaflet", "LocalStorage"],
+        "liveLink": "https://weather.alexjohnson.dev",
+        "codeLink": "https://github.com/alexjohnson/weather-dashboard",
+        "features": [
+            "Real-time weather data",
+            "5-day detailed forecast",
+            "Interactive weather maps",
+            "Location-based alerts",
+            "Favorite locations",
+            "Theme customization",
+            "Offline data caching"
+        ],
+        "technologies": [
+            "Vanilla JavaScript (ES6+)",
+            "Weather API integration",
+            "Chart.js for data visualization",
+            "Leaflet for maps",
+            "LocalStorage for caching"
+        ],
+        "date": "2023-04-18",
+        "status": "completed"
+    },
+    {
+        "id": "project-5",
+        "title": "Portfolio Website",
+        "description": "A modern, responsive portfolio website showcasing projects, skills, and experience. Built with performance and accessibility in mind.",
+        "image": "../assets/images/projects/portfolio.jpg",
+        "category": "design",
+        "tags": ["HTML", "CSS", "JavaScript", "Responsive", "Accessibility"],
+        "liveLink": "https://alexjohnson.dev",
+        "codeLink": "https://github.com/alexjohnson/portfolio",
+        "features": [
+            "Fully responsive design",
+            "Dark/Light theme toggle",
+            "Project showcase with filtering",
+            "Performance optimized",
+            "WCAG 2.1 compliant",
+            "SEO optimized",
+            "Contact form with validation"
+        ],
+        "technologies": [
+            "Semantic HTML5",
+            "CSS Grid & Flexbox",
+            "Vanilla JavaScript",
+            "Intersection Observer API",
+            "Form validation"
+        ],
+        "date": "2023-02-05",
+        "status": "completed"
+    },
+    {
+        "id": "project-6",
+        "title": "AI Content Generator",
+        "description": "An AI-powered content creation tool with multiple writing styles, templates, and content optimization features. Helps writers create high-quality content efficiently.",
+        "image": "../assets/images/projects/ai-content.jpg",
+        "category": "fullstack",
+        "tags": ["Python", "OpenAI", "FastAPI", "React", "PostgreSQL"],
+        "liveLink": "https://ai-content.alexjohnson.dev",
+        "codeLink": "https://github.com/alexjohnson/ai-content-generator",
+        "features": [
+            "AI-powered writing assistance",
+            "Multiple content templates",
+            "Tone & style customization",
+            "Content optimization suggestions",
+            "Export to multiple formats",
+            "Team collaboration",
+            "Usage analytics dashboard"
+        ],
+        "technologies": [
+            "Python with FastAPI",
+            "OpenAI GPT API",
+            "React frontend",
+            "PostgreSQL database",
+            "Redis for caching"
+        ],
+        "date": "2023-11-30",
+        "status": "completed"
+    },
+    {
+        "id": "project-7",
+        "title": "Real Estate Platform",
+        "description": "A comprehensive real estate listing platform with property search, virtual tours, and agent management system.",
+        "image": "../assets/images/projects/realestate.jpg",
+        "category": "web",
+        "tags": ["Next.js", "TypeScript", "Prisma", "AWS S3", "Mapbox"],
+        "liveLink": "https://realestate.alexjohnson.dev",
+        "codeLink": "https://github.com/alexjohnson/real-estate",
+        "features": [
+            "Advanced property search",
+            "Virtual tour integration",
+            "Agent management system",
+            "Property comparison tool",
+            "Mortgage calculator",
+            "Favorite properties",
+            "Email notifications"
+        ],
+        "technologies": [
+            "Next.js with TypeScript",
+            "Prisma ORM",
+            "AWS S3 for media",
+            "Mapbox for maps",
+            "SendGrid for emails"
+        ],
+        "date": "2023-09-14",
+        "status": "completed"
+    },
+    {
+        "id": "project-8",
+        "title": "Finance Dashboard",
+        "description": "Personal finance management dashboard with budget tracking, expense analysis, and investment portfolio monitoring.",
+        "image": "../assets/images/projects/finance.jpg",
+        "category": "fullstack",
+        "tags": ["React", "D3.js", "Node.js", "Plaid API", "Chart.js"],
+        "liveLink": "https://finance.alexjohnson.dev",
+        "codeLink": "https://github.com/alexjohnson/finance-dashboard",
+        "features": [
+            "Budget planning & tracking",
+            "Expense categorization",
+            "Investment portfolio tracker",
+            "Financial goal setting",
+            "Bill payment reminders",
+            "Data visualization",
+            "Bank integration"
+        ],
+        "technologies": [
+            "React with Hooks",
+            "D3.js for charts",
+            "Node.js backend",
+            "Plaid API integration",
+            "JWT authentication"
+        ],
+        "date": "2023-07-03",
+        "status": "completed"
+    },
+    {
+        "id": "project-9",
+        "title": "Learning Management System",
+        "description": "An online learning platform with course management, video streaming, quizzes, and progress tracking.",
+        "image": "../assets/images/projects/lms.jpg",
+        "category": "fullstack",
+        "tags": ["Django", "React", "PostgreSQL", "Video.js", "WebRTC"],
+        "liveLink": "https://lms.alexjohnson.dev",
+        "codeLink": "https://github.com/alexjohnson/learning-system",
+        "features": [
+            "Course creation & management",
+            "Video streaming platform",
+            "Interactive quizzes",
+            "Progress tracking",
+            "Discussion forums",
+            "Certificate generation",
+            "Mobile responsive"
+        ],
+        "technologies": [
+            "Django REST Framework",
+            "React frontend",
+            "PostgreSQL database",
+            "Video.js player",
+            "WebRTC for live classes"
+        ],
+        "date": "2023-05-20",
+        "status": "completed"
+    },
+    {
+        "id": "project-10",
+        "title": "Social Media Analytics",
+        "description": "Analytics dashboard for social media performance tracking with insights, reporting, and competitor analysis.",
+        "image": "../assets/images/projects/analytics.jpg",
+        "category": "web",
+        "tags": ["Vue.js", "Chart.js", "Social APIs", "WebSocket", "IndexedDB"],
+        "liveLink": "https://analytics.alexjohnson.dev",
+        "codeLink": "https://github.com/alexjohnson/social-analytics",
+        "features": [
+            "Multi-platform analytics",
+            "Real-time data updates",
+            "Competitor analysis",
+            "Custom reporting",
+            "Scheduled reports",
+            "Data export",
+            "Team collaboration"
+        ],
+        "technologies": [
+            "Vue.js with Composition API",
+            "Chart.js visualization",
+            "Social media APIs",
+            "WebSocket for real-time",
+            "IndexedDB for offline"
+        ],
+        "date": "2023-03-12",
+        "status": "completed"
+    }
+]

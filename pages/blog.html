@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Lemuel Kiptoo</title>
+    <meta name="description" content="Blog by Alex Johnson - Web development insights and tutorials">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components/header.css">
+    <link rel="stylesheet" href="../css/components/footer.css">
+    <link rel="stylesheet" href="../css/components/cards.css">
+    <link rel="stylesheet" href="../css/components/buttons.css">
+    <link rel="stylesheet" href="../css/pages/blog.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="../index.html" class="logo">
+                    <span class="logo-text">AJ</span>
+                    <span class="logo-dot">.</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                        <span class="hamburger"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="blog-header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="page-title">My <span>Blog</span></h1>
+                <p class="page-subtitle">Insights, tutorials, and thoughts on web development</p>
+                
+                <div class="newsletter-form">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to get the latest posts delivered to your inbox</p>
+                    <form class="subscribe-form" id="subscribeForm">
+                        <div class="input-group">
+                            <input 
+                                type="email" 
+                                placeholder="Enter your email"
+                                class="subscribe-input"
+                                required
+                            >
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Subscribe
+                            </button>
+                        </div>
+                        <p class="form-note">No spam. Unsubscribe at any time.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="featured-post" id="featuredPost">
+        <!-- Featured post loaded dynamically -->
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="blog-posts">
+        <div class="container">
+            <div class="blog-controls">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input 
+                        type="text" 
+                        id="blogSearch"
+                        placeholder="Search articles..."
+                    >
+                </div>
+                
+                <div class="categories-filter" id="categoriesFilter">
+                    <!-- Categories loaded dynamically -->
+                </div>
+            </div>
+            
+            <div class="posts-grid" id="postsGrid">
+                <!-- Blog posts loaded dynamically -->
+            </div>
+            
+            <!-- Load More -->
+            <div class="load-more">
+                <button class="btn btn-outline" id="loadMore">
+                    <i class="fas fa-plus"></i> Load More Articles
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Tags -->
+    <section class="popular-tags">
+        <div class="container">
+            <h2 class="section-title">Popular <span>Tags</span></h2>
+            <div class="tags-cloud" id="tagsCloud">
+                <!-- Tags loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section class="newsletter-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Join the Community</h2>
+                <p>Get weekly insights on web development, career tips, and exclusive content</p>
+                <form class="cta-form" id="ctaForm">
+                    <div class="input-group">
+                        <input 
+                            type="email" 
+                            placeholder="Your email address"
+                            required
+                        >
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i> Subscribe
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Same as index.html footer -->
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span>  Lemuel Kiptoo. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <span class="separator">•</span>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+    <script src="../js/components/navigation.js"></script>
+    <script src="../js/components/theme.js"></script>
+    <script src="../js/pages/blog.js"></script>
+</body>
+</html>

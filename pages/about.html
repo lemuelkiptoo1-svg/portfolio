@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Lemuel Kiptoo</title>
+    <meta name="description" content="Learn more about Alex Johnson - Full Stack Developer, skills, experience, and journey">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components/header.css">
+    <link rel="stylesheet" href="../css/components/footer.css">
+    <link rel="stylesheet" href="../css/components/cards.css">
+    <link rel="stylesheet" href="../css/components/buttons.css">
+    <link rel="stylesheet" href="../css/pages/about.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="../index.html" class="logo">
+                    <span class="logo-text">AJ</span>
+                    <span class="logo-dot">.</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                        <span class="hamburger"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="page-title">About <span>Me</span></h1>
+                <p class="page-subtitle">Get to know my journey, skills, and passion for technology</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Intro -->
+    <section class="about-intro">
+        <div class="container">
+            <div class="intro-content">
+                <div class="intro-image">
+                    <img src="../assets/images/profile.jpg" alt="Lemuel Kiptoo" class="profile-img" loading="lazy">
+                </div>
+                <div class="intro-text">
+                    <h2>Hello! I'm Lemuel Kiptoo</h2>
+                    <p class="lead">
+                        A passionate Full Stack Developer with 2+ years of experience building modern web applications. 
+                        I specialize in creating seamless digital experiences that solve real-world problems.
+                    </p>
+                    <p>
+                        My journey in tech started with a curiosity about how things work, which evolved into a 
+                        career building applications for startups and enterprises. I believe in clean code, 
+                        continuous learning, and delivering value through technology.
+                    </p>
+                    
+                    <div class="intro-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">30+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10k+</span>
+                            <span class="stat-label">Lines of Code</span>
+                        </div>
+                    </div>
+                    
+                    <a href="../assets/downloads/resume.pdf" download class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Expertise -->
+    <section class="skills-detailed">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & <span>Expertise</span></h2>
+                <p class="section-subtitle">Technologies I work with daily</p>
+            </div>
+            
+            <div class="skills-categories" id="skillsDetailed">
+                <!-- Skills loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section class="experience-timeline">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Work <span>Experience</span></h2>
+                <p class="section-subtitle">My professional journey</p>
+            </div>
+            
+            <div class="timeline" id="experienceTimeline">
+                <!-- Experience loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="education">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education & <span>Certifications</span></h2>
+                <p class="section-subtitle">My learning journey</p>
+            </div>
+            
+            <div class="education-grid" id="educationGrid">
+                <!-- Education loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Interests -->
+    <section class="interests">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Personal <span>Interests</span></h2>
+                <p class="section-subtitle">Beyond the code</p>
+            </div>
+            
+            <div class="interests-grid">
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Reading</h3>
+                    <p>Tech books, sci-fi, and business literature</p>
+                </div>
+                
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <i class="fas fa-hiking"></i>
+                    </div>
+                    <h3>Hiking</h3>
+                    <p>Exploring nature trails and mountains</p>
+                </div>
+                
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Music</h3>
+                    <p>Playing guitar and discovering new artists</p>
+                </div>
+                
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Gaming</h3>
+                    <p>Strategy games and indie titles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Let's Work Together</h2>
+                <p>Have a project in mind? I'd love to hear about it!</p>
+                <a href="contact.html" class="btn btn-primary btn-large">
+                    <i class="fas fa-paper-plane"></i> Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Same as index.html footer -->
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Alex Johnson. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <span class="separator">•</span>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+    <script src="../js/components/navigation.js"></script>
+    <script src="../js/components/theme.js"></script>
+    <script src="../js/pages/about.js"></script>
+</body>
+</html>

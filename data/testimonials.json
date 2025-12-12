@@ -1,0 +1,90 @@
+[
+    {
+        "id": "testimonial-1",
+        "name": "Sarah Johnson",
+        "position": "CTO at TechSolutions Inc.",
+        "company": "TechSolutions Inc.",
+        "avatar": "../assets/images/testimonials/sarah.jpg",
+        "content": "Alex transformed our e-commerce platform with exceptional attention to detail and technical expertise. The project was delivered ahead of schedule and exceeded all our expectations.",
+        "rating": 5,
+        "date": "2023-11-15",
+        "project": "E-Commerce Platform"
+    },
+    {
+        "id": "testimonial-2",
+        "name": "Michael Chen",
+        "position": "Product Manager",
+        "company": "StartupXYZ",
+        "avatar": "../assets/images/testimonials/michael.jpg",
+        "content": "Working with Alex was a game-changer for our product. His ability to understand complex requirements and translate them into elegant solutions is remarkable. Highly recommended!",
+        "rating": 5,
+        "date": "2023-09-22",
+        "project": "Task Management App"
+    },
+    {
+        "id": "testimonial-3",
+        "name": "Emily Rodriguez",
+        "position": "Founder & CEO",
+        "company": "FitLife App",
+        "avatar": "../assets/images/testimonials/emily.jpg",
+        "content": "Alex developed our fitness app from concept to launch. His technical skills combined with his understanding of user experience created a product our users love.",
+        "rating": 5,
+        "date": "2023-08-10",
+        "project": "Fitness Tracker Mobile App"
+    },
+    {
+        "id": "testimonial-4",
+        "name": "David Wilson",
+        "position": "Director of Engineering",
+        "company": "Enterprise Corp",
+        "avatar": "../assets/images/testimonials/david.jpg",
+        "content": "The weather dashboard Alex built has become an essential tool for our operations team. The reliability and performance have been outstanding.",
+        "rating": 4,
+        "date": "2023-06-05",
+        "project": "Weather Dashboard"
+    },
+    {
+        "id": "testimonial-5",
+        "name": "Jessica Lee",
+        "position": "Marketing Director",
+        "company": "Creative Agency",
+        "avatar": "../assets/images/testimonials/jessica.jpg",
+        "content": "Alex's portfolio design work for our agency was exceptional. He captured our brand perfectly and delivered a website that performs beautifully across all devices.",
+        "rating": 5,
+        "date": "2023-04-18",
+        "project": "Portfolio Website"
+    },
+    {
+        "id": "testimonial-6",
+        "name": "Robert Kim",
+        "position": "AI Research Lead",
+        "company": "Innovate AI",
+        "avatar": "../assets/images/testimonials/robert.jpg",
+        "content": "The AI content generator Alex developed has significantly improved our content production workflow. His ability to integrate complex AI APIs was impressive.",
+        "rating": 5,
+        "date": "2023-12-01",
+        "project": "AI Content Generator"
+    },
+    {
+        "id": "testimonial-7",
+        "name": "Amanda Scott",
+        "position": "Real Estate Broker",
+        "company": "Premier Properties",
+        "avatar": "../assets/images/testimonials/amanda.jpg",
+        "content": "Our real estate platform has seen a 40% increase in engagement since Alex's redesign. His understanding of user behavior and technical implementation was outstanding.",
+        "rating": 5,
+        "date": "2023-10-05",
+        "project": "Real Estate Platform"
+    },
+    {
+        "id": "testimonial-8",
+        "name": "Thomas Baker",
+        "position": "Financial Advisor",
+        "company": "Wealth Management Inc.",
+        "avatar": "../assets/images/testimonials/thomas.jpg",
+        "content": "The finance dashboard Alex created provides our clients with clear, actionable insights. His attention to security and data accuracy was particularly impressive.",
+        "rating": 4,
+        "date": "2023-07-20",
+        "project": "Finance Dashboard"
+    }
+]
